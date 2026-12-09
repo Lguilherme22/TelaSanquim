@@ -1,0 +1,1 @@
+CREATE DATABASE sanquim CHARACTER SET utf8mb4;
