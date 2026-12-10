@@ -1,0 +1,15 @@
+{
+  "name": "sanquim-academico",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace sanquim-frontend",
+    "start": "npm run build && npm start --workspace sanquim-backend",
+    "dev:backend": "npm run dev --workspace sanquim-backend",
+    "dev:frontend": "npm run dev --workspace sanquim-frontend"
+  }
+}
